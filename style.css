@@ -1,0 +1,39 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+@font-face {
+  font-family: myfont;
+  src: url(fontname);
+}
+
+body {
+    margin: 20px;
+    background-color: snowwhite;
+}
+h2{
+	font-family:serif;
+	font-size:30pt;
+	color: lawngreen;
+}
+
+li{
+	margin-left: 10%;
+}
+.green {
+	color: hotpink;
+}
+
+p2{
+	width:100px;
+}
+
+img{
+	width:600px;
+}
+
+@media screen and (max-width: 704px) {
+
+}
