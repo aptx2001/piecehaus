@@ -4,35 +4,47 @@
  box-sizing: border-box;
 }
 
-@font-face {
-  font-family: myfont;
-  src: url(fontname);
+body {
+    margin: 50px;
+    background-color: whitesmoke;
 }
 
-body {
-    margin: 20px;
-    background-color: snowwhite;
+h1 {
+	font-family: cursive;
 }
-h2{
-	font-family:serif;
-	font-size:30pt;
-	color: lawngreen;
+
+p {
+	margin-left: 100px;
+	margin-right: 400px;
+	color: rosybrown;
+	font-size: 25px;
+}
+
+h2 {
+	margin-left: 380px;
+}
+
+h3 {
+	margin-left: 130px;
+	font-size: 25px;
+}
+
+ul{
+
+}
+
+ol{
+	margin-left: 200px;
 }
 
 li{
-	margin-left: 10%;
-}
-.green {
-	color: hotpink;
+	margin-left : 200px;
 }
 
-p2{
-	width:100px;
+img {
+	width: 500px;
 }
 
-img{
-	width:600px;
-}
 
 @media screen and (max-width: 704px) {
 
